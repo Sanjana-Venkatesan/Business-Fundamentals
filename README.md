@@ -91,5 +91,3 @@ This README covers three projects on campus room booking, merchant payments stra
 **Trade-offs.** The plan accepts higher TPA fees, 12 more months of software dependence and more governance effort.
 
 ---
-
-*The two written reports disclose the use of generative AI for editing and organisation support.*
